@@ -1,0 +1,12 @@
+# Runtime data — never commit real enquiry submissions
+enquiries.log
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp

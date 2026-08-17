@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /config.php
+Disallow: /contact-handler.php
+Disallow: /enquiries.log
+
+Sitemap: https://www.dynabyte.co.bw/sitemap.xml
