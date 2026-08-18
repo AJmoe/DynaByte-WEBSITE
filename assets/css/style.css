@@ -766,6 +766,20 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
 @media (max-width: 560px) { .footer-top { grid-template-columns: 1fr; } }
 .footer-top .brand { margin-bottom: 14px; }
 .footer-top p { font-size: 13.5px; line-height: 1.7; max-width: 320px; }
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-top: 16px;
+  border: 1px solid rgba(255,255,255,0.22);
+  color: rgba(255,255,255,0.72);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.footer-social svg { width: 16px; height: 16px; }
+.footer-social:hover,
+.footer-social:focus-visible { color: #fff; border-color: rgba(255,255,255,0.5); }
 .footer-col h5 {
   font-family: 'Plex Mono', monospace;
   font-size: 11px;

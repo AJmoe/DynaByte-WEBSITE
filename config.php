@@ -12,6 +12,7 @@ define('SITE_PHONE_2', '+267 71 289 895');
 define('SITE_PHONE_2_HREF', '+26771289895');
 define('SITE_EMAIL', 'info@dynabyte.co.bw');
 define('SITE_ADDRESS', 'P.O. Box 175, Serowe, Botswana');
+define('SITE_FACEBOOK_URL', 'https://www.facebook.com/profile.php?id=61592494838232');
 define('CURRENT_YEAR', date('Y'));
 
 // Where the contact form should send enquiries.
