@@ -1,7 +1,7 @@
 <?php
 $base = '../';
 $page_title = 'Secure Digital Identity & Critical Infrastructure';
-$meta_description = 'Encryption, authentication, and identity solutions for Government, Parastatals, and Private Institutions — delivered as technical partner to Vlatacom.';
+$meta_description = 'Encryption, authentication, and identity solutions for Government, Parastatals, and Private Institutions, delivered as technical partner to Vlatacom.';
 $active = 'identity';
 require __DIR__ . '/../includes/header.php';
 ?>
@@ -24,28 +24,28 @@ require __DIR__ . '/../includes/header.php';
       <div class="tile c3 photo ar-standard reveal">
         <img src="../assets/img/photos/device-vlad1.jpg" alt="vLAD-1 biometric login and access device with smart card reader" loading="lazy">
         <div class="cap">
-          <h4>vLAD-1 — Login &amp; Access Device</h4>
+          <h4>vLAD-1 · Login &amp; Access Device</h4>
           <p>Biometric access control using a three-factor model: something the user has (smart card), knows (PIN), and is (fingerprint).</p>
         </div>
       </div>
       <div class="tile c3 photo ar-standard reveal" style="--i:1">
         <img src="../assets/img/photos/device-vpcpfc.jpg" alt="vPCP-FC file encryption and cloud platform hardware unit" loading="lazy">
         <div class="cap">
-          <h4>vPCP-FC — File Encryption &amp; Cloud Platform</h4>
+          <h4>vPCP-FC · File Encryption &amp; Cloud Platform</h4>
           <p>Secure file exchange over insecure channels such as the public internet, with dedicated-hardware encryption.</p>
         </div>
       </div>
       <div class="tile c3 photo ar-standard reveal" style="--i:2">
         <img src="../assets/img/photos/device-vpcpv.jpg" alt="vPCP-V handheld voice encryption platform device" loading="lazy">
         <div class="cap">
-          <h4>vPCP-V — Voice Encryption Platform</h4>
+          <h4>vPCP-V · Voice Encryption Platform</h4>
           <p>Compact device for encrypting voice communications across VoIP, public, mobile, or landline systems.</p>
         </div>
       </div>
       <div class="tile c3 photo ar-standard reveal" style="--i:3">
         <img src="../assets/img/photos/device-vkds.jpg" alt="vKDS tamper-proof key distribution system terminal" loading="lazy">
         <div class="cap">
-          <h4>vKDS — Key Distribution System</h4>
+          <h4>vKDS · Key Distribution System</h4>
           <p>Tamper-proof terminal for distributing cryptographic keys, with a built-in security access module (SAM).</p>
         </div>
       </div>
@@ -57,16 +57,16 @@ require __DIR__ . '/../includes/header.php';
   <div class="container">
     <span class="eyebrow copper reveal">National eID &amp; Identity Infrastructure</span>
     <h2 class="section-title reveal">A secure credential for every citizen and resident.</h2>
-    <p class="section-intro">DynaByte supports national electronic-identity programmes that give every citizen and resident a secure, internationally recognised credential — improving service delivery while keeping data and infrastructure under sovereign control.</p>
+    <p class="section-intro">DynaByte supports national electronic-identity programmes that give every citizen and resident a secure, internationally recognised credential, improving service delivery while keeping data and infrastructure under sovereign control.</p>
 
     <div class="grid-4">
-      <div class="feature"><h4>DMS</h4><p>Document Management Station — initialises the document creation process.</p></div>
-      <div class="feature"><h4>ENR</h4><p>Enrolment Station — captures applicant biometric data: facial image, signature, fingerprints.</p></div>
-      <div class="feature"><h4>VDM</h4><p>Document Manager — real-time identity verification and lifecycle management.</p></div>
-      <div class="feature"><h4>PPM</h4><p>Print &amp; Personalisation Management — controls card personalisation.</p></div>
+      <div class="feature"><h4>DMS</h4><p>Document Management Station: initialises the document creation process.</p></div>
+      <div class="feature"><h4>ENR</h4><p>Enrolment Station: captures applicant biometric data, including facial image, signature, and fingerprints.</p></div>
+      <div class="feature"><h4>VDM</h4><p>Document Manager: real-time identity verification and lifecycle management.</p></div>
+      <div class="feature"><h4>PPM</h4><p>Print &amp; Personalisation Management: controls card personalisation.</p></div>
     </div>
     <div style="margin-top:20px;">
-      <div class="feature"><h4>QA</h4><p>Quality Assurance — visual and optical/electronic inspection of the personalised card.</p></div>
+      <div class="feature"><h4>QA</h4><p>Quality Assurance: visual and optical/electronic inspection of the personalised card.</p></div>
     </div>
   </div>
 </section>
@@ -89,7 +89,7 @@ require __DIR__ . '/../includes/header.php';
   <div class="container">
     <span class="eyebrow copper reveal">National register</span>
     <h2 class="section-title reveal">One register, several government functions.</h2>
-    <p class="section-intro">The national register consolidates data from birth and death registration, marriage and divorce records, national ID enrolment, and civil, passport, and divorce-notification applications — producing certificates and notices, and feeding other core government subsystems.</p>
+    <p class="section-intro">The national register consolidates data from birth and death registration, marriage and divorce records, national ID enrolment, and civil, passport, and divorce-notification applications. It produces certificates and notices, and feeds other core government subsystems.</p>
 
     <div class="benefits">
       <div class="benefit-col">

@@ -373,7 +373,9 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
   font-family: 'Plex Mono', monospace;
   font-size: 12.5px;
   display: none;
+  transition: color 0.15s ease;
 }
+.nav-cta .phone:hover { color: #fff; }
 
 .nav-toggle {
   display: none;
@@ -538,21 +540,30 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
 .pillar-card .more { font-weight: 600; font-size: 13.5px; display: inline-flex; align-items: center; gap: 6px; }
 .pillar-card.copper .more { color: var(--accent); }
 .pillar-card.teal .more { color: var(--water); }
+.more .arrow { display: inline-block; transition: transform 0.2s ease; }
+.more:hover .arrow { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) { .more:hover .arrow { transform: none; } }
 .pillar-card .preview-strip { display: flex; gap: 8px; margin-bottom: 20px; }
 .pillar-card .preview-strip img {
   width: 76px; height: 76px;
   object-fit: cover;
   border: 1px solid var(--border);
   background: var(--surface-2);
+  transition: transform 0.25s ease;
 }
+.pillar-card .preview-strip img:hover { transform: scale(1.08); }
+@media (prefers-reduced-motion: reduce) { .pillar-card .preview-strip img:hover { transform: none; } }
 
 /* competency / product grid item */
 .feature {
   border-left: 2px solid var(--border-strong);
   padding: 4px 0 4px 18px;
+  transition: border-left-color 0.2s ease, transform 0.2s ease;
 }
+.feature:hover { border-left-color: var(--accent); transform: translateX(3px); }
 .feature h4 { font-size: 15px; font-weight: 600; margin-bottom: 6px; font-family: 'Plex Sans'; }
 .feature p { font-size: 13.8px; color: var(--ink-soft); line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) { .feature:hover { transform: none; } }
 
 /* spec panel — used on solution detail pages */
 .spec {
@@ -686,10 +697,13 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
   justify-content: space-between;
   align-items: flex-start;
   gap: 20px;
-  padding: 22px 0;
+  padding: 22px 20px;
+  margin: 0 -20px;
   border-bottom: 1px solid var(--border);
   flex-wrap: wrap;
+  transition: background-color 0.15s ease;
 }
+.partner-row:hover { background: var(--surface-2); }
 .partner-row:last-child { border-bottom: none; }
 .partner-row .label {
   font-family: 'Plex Mono', monospace;
@@ -790,8 +804,17 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
   margin-bottom: 16px;
 }
 .footer-col li { margin-bottom: 10px; }
-.footer-col a { font-size: 14px; color: rgba(255,255,255,0.72); }
-.footer-col a:hover { color: #fff; }
+.footer-col a {
+  font-size: 14px;
+  color: rgba(255,255,255,0.72);
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  background-size: 0% 1px;
+  transition: color 0.15s ease, background-size 0.2s ease;
+}
+.footer-col a:hover { color: #fff; background-size: 100% 1px; }
+@media (prefers-reduced-motion: reduce) { .footer-col a { transition: color 0.15s ease; } }
 .footer-bottom {
   display: flex;
   justify-content: space-between;
@@ -937,8 +960,11 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
 /* ---- Micro-feedback ---- */
 .btn { transform: translateZ(0); }
 .btn:active { transform: scale(0.96); }
-.pillar-card, .card, .spec, .bento .tile { transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
-.pillar-card:hover, .bento .tile:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.pillar-card, .card, .spec, .bento .tile, .benefit-col { transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+.pillar-card:hover, .bento .tile:hover, .card:hover, .benefit-col:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+@media (prefers-reduced-motion: reduce) {
+  .pillar-card:hover, .bento .tile:hover, .card:hover, .benefit-col:hover { transform: none; }
+}
 
 @media (min-width: 941px) {
   .nav-main a.nav-link { border-bottom-color: transparent; position: relative; }
@@ -987,7 +1013,9 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
   overflow: hidden;
   aspect-ratio: 4 / 3.1;
 }
-.split .imgwrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.split .imgwrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+.split .imgwrap:hover img { transform: scale(1.06); }
+@media (prefers-reduced-motion: reduce) { .split .imgwrap:hover img { transform: none; } }
 .split .imgwrap .tag {
   position: absolute;
   left: 16px; bottom: 16px;
@@ -1034,7 +1062,9 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
   color: var(--accent);
 }
 .bento .tile.photo { padding: 0; }
-.bento .tile.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bento .tile.photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+.bento .tile.photo:hover img { transform: scale(1.06); }
+@media (prefers-reduced-motion: reduce) { .bento .tile.photo:hover img { transform: none; } }
 /* Grid auto-row height is indefinite, so a plain height:100% on the image
    collapses unpredictably (it falls back to intrinsic aspect ratio at full
    width). Give every photo tile an explicit ratio instead — definite, no
@@ -1146,6 +1176,15 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
   font-family: 'Plex Sans', sans-serif;
   font-size: 12.5px;
   fill: var(--ink-faint);
+}
+.geo-point { cursor: default; }
+.geo-point .geo-pin-dot, .geo-point .geo-pin-hq { transition: r 0.2s ease; }
+.geo-point:hover .geo-pin-dot, .geo-point:hover .geo-pin-hq { r: 9; }
+.geo-point .geo-label { transition: fill 0.2s ease; }
+.geo-point:hover .geo-label { fill: var(--accent); }
+.geo-point.hq:hover .geo-label { fill: var(--water); }
+@media (prefers-reduced-motion: reduce) {
+  .geo-point:hover .geo-pin-dot, .geo-point:hover .geo-pin-hq { r: 7; }
 }
 .geo-map-compact {
   max-width: 460px;

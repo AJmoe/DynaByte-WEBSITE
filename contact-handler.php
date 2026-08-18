@@ -27,7 +27,7 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 
 // Honeypot — real visitors never fill this hidden field in.
 if (!empty($_POST['website'])) {
-    respond(true, 'Thank you — we\'ll be in touch shortly.');
+    respond(true, 'Thank you. We\'ll be in touch shortly.');
 }
 
 $name         = trim($_POST['name'] ?? '');
@@ -84,4 +84,4 @@ $mailSent = @mail(CONTACT_RECIPIENT, $subject, $body, $headers);
 
 // Even if mail() isn't configured on this environment, the enquiry is
 // already safely logged above, so we still confirm success to the visitor.
-respond(true, "Thank you, {$name} — your request has reached us. We'll be in touch shortly.");
+respond(true, "Thank you, {$name}. Your request has reached us. We'll be in touch shortly.");

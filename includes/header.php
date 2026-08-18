@@ -95,7 +95,7 @@ $nav_items = [
     </nav>
 
     <div class="nav-cta">
-      <span class="phone">☎ <?= SITE_PHONE_1 ?></span>
+      <a class="phone" href="tel:<?= SITE_PHONE_1_HREF ?>">☎ <?= SITE_PHONE_1 ?></a>
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
         <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.5M12 19v2.5M4.5 12H2M22 12h-2.5M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M18.4 5.6l-1.8 1.8M7.4 16.6l-1.8 1.8"/></svg>
         <svg class="i-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>

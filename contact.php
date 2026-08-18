@@ -64,7 +64,7 @@ require __DIR__ . '/includes/header.php';
           </div>
 
           <button type="submit" class="btn btn-primary" style="margin-top:20px;">Submit Request</button>
-          <p class="form-note">We respond to every enquiry directly — no automated chat, no mailing list sign-up.</p>
+          <p class="form-note">We respond to every enquiry directly. No automated chat, no mailing list sign-up.</p>
         </form>
       </div>
 

@@ -21,7 +21,7 @@ require __DIR__ . '/includes/header.php';
         <span class="eyebrow navy">Who we are</span>
         <h2 class="section-title">Engineering discipline built for sovereign, critical systems.</h2>
         <p style="color:var(--ink-soft); font-size:15.5px; line-height:1.8; margin-bottom:18px;">
-          DynaByte delivers secure, engineered solutions across two complementary domains: secure digital identity &amp; critical infrastructure, and smart water management. Our engineering foundation was built in secure information and communication technology, applied cryptography, biometrics, and multi-sensor integration — disciplines developed alongside our technical partner Vlatacom in support of national identity, border-control, and critical-infrastructure programmes.
+          DynaByte delivers secure, engineered solutions across two complementary domains: secure digital identity &amp; critical infrastructure, and smart water management. Our engineering foundation was built in secure information and communication technology, applied cryptography, biometrics, and multi-sensor integration, disciplines we developed alongside our technical partner Vlatacom in support of national identity, border-control, and critical-infrastructure programmes.
         </p>
         <p style="color:var(--ink-soft); font-size:15.5px; line-height:1.8;">
           We apply that same security-first engineering discipline to the water sector, helping municipalities modernise metering, protect revenue, and rehabilitate ageing infrastructure, with technology and delivery teams rooted in Botswana. As a Botswana-based company, we customise our solutions to each client's specific needs rather than applying a fixed, generic package.
@@ -44,7 +44,7 @@ require __DIR__ . '/includes/header.php';
       </div>
       <div class="card">
         <span class="eyebrow teal">Mission</span>
-        <p style="font-family:'Plex Serif',Georgia,serif; font-size:17px; line-height:1.65; color:var(--ink);">To deliver secure, locally-owned solutions across digital identity, critical infrastructure, and water management — helping government, parastatal, and municipal partners protect revenue and data, extend infrastructure life, and improve service delivery to citizens.</p>
+        <p style="font-family:'Plex Serif',Georgia,serif; font-size:17px; line-height:1.65; color:var(--ink);">To deliver secure, locally-owned solutions across digital identity, critical infrastructure, and water management, helping government, parastatal, and municipal partners protect revenue and data, extend infrastructure life, and improve service delivery to citizens.</p>
       </div>
     </div>
   </div>
@@ -123,7 +123,7 @@ require __DIR__ . '/includes/header.php';
 <section class="cta-band">
   <div class="container">
     <h2>Want to talk through your institution's needs?</h2>
-    <p>We tailor every engagement to the client's infrastructure, budget, and priorities — starting with a conversation.</p>
+    <p>We tailor every engagement to the client's infrastructure, budget, and priorities. It starts with a conversation.</p>
     <div class="btns">
       <a class="btn btn-primary" href="contact.php">Request a Consultation</a>
     </div>

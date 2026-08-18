@@ -17,7 +17,7 @@ $botswana_path_d = file_get_contents(__DIR__ . '/botswana-path-d.txt');
     </g>
 
     <!-- Serowe — home base -->
-    <g>
+    <g class="geo-point hq">
       <circle class="geo-pin-pulse hq" cx="456.9" cy="341.3" r="8"/>
       <circle class="geo-pin-hq" cx="456.9" cy="341.3" r="7"/>
       <text class="geo-label" x="418" y="322" font-weight="600" text-anchor="end">Serowe</text>
@@ -25,7 +25,7 @@ $botswana_path_d = file_get_contents(__DIR__ . '/botswana-path-d.txt');
     </g>
 
     <!-- Francistown -->
-    <g>
+    <g class="geo-point">
       <circle class="geo-pin-pulse" cx="511.5" cy="250.0" r="8"/>
       <circle class="geo-pin-dot" cx="511.5" cy="250.0" r="7"/>
       <text class="geo-label" x="524" y="246" font-weight="600">Francistown</text>
@@ -33,7 +33,7 @@ $botswana_path_d = file_get_contents(__DIR__ . '/botswana-path-d.txt');
     </g>
 
     <!-- Palapye -->
-    <g>
+    <g class="geo-point">
       <circle class="geo-pin-pulse" cx="485.9" cy="352.7" r="8"/>
       <circle class="geo-pin-dot" cx="485.9" cy="352.7" r="7"/>
       <text class="geo-label" x="499" y="365" font-weight="600">Palapye</text>
@@ -41,7 +41,7 @@ $botswana_path_d = file_get_contents(__DIR__ . '/botswana-path-d.txt');
     </g>
 
     <!-- Gaborone -->
-    <g>
+    <g class="geo-point">
       <circle class="geo-pin-pulse" cx="402.6" cy="508.9" r="8"/>
       <circle class="geo-pin-dot" cx="402.6" cy="508.9" r="7"/>
       <text class="geo-label" x="416" y="505" font-weight="600">Gaborone</text>

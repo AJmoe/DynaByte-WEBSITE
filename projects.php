@@ -38,7 +38,7 @@ require __DIR__ . '/includes/header.php';
       <?php require __DIR__ . '/includes/botswana-map.php'; ?>
       <div class="grid-2" style="gap:20px;">
         <div class="feature" style="border-left-color:var(--water)">
-          <h4>Serowe — Home base</h4>
+          <h4>Serowe · Home base</h4>
           <p>DynaByte's home base, from where our delivery teams operate across the country.</p>
         </div>
         <div class="feature">

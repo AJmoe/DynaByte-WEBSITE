@@ -10,7 +10,7 @@ require __DIR__ . '/includes/header.php';
   <div class="container">
     <div class="breadcrumb"><a href="index.php">Home</a> / Partners</div>
     <h1 class="page-title">Strategic Partnerships</h1>
-    <p class="lede">DynaByte does not work alone. We maintain strategic partnerships across secure ICT, water management, hardware manufacturing, and specialist field services — combining cryptographic security, metering hardware, IoT connectivity, and civil works under one coordinated delivery team.</p>
+    <p class="lede">DynaByte does not work alone. We maintain strategic partnerships across secure ICT, water management, hardware manufacturing, and specialist field services, combining cryptographic security, metering hardware, IoT connectivity, and civil works under one coordinated delivery team.</p>
   </div>
 </section>
 
@@ -28,7 +28,7 @@ require __DIR__ . '/includes/header.php';
 
     <div class="partner-row">
       <div class="label">Secure ICT</div>
-      <div class="txt"><b>Vlatacom</b> — our technical partner for secure digital identity and critical-infrastructure engineering, including encryption, authentication, and national eID systems.</div>
+      <div class="txt"><b>Vlatacom</b>, our technical partner for secure digital identity and critical-infrastructure engineering, including encryption, authentication, and national eID systems.</div>
     </div>
     <div class="partner-row">
       <div class="label">Water Management</div>
@@ -44,7 +44,7 @@ require __DIR__ . '/includes/header.php';
     </div>
 
     <div class="note-box" style="margin-top:32px;">
-      This page lists partnership categories rather than a full roster of named partners — several partner relationships involve government-linked or security-sensitive work, and are named here only where DynaByte and the partner have agreed to public disclosure.
+      This page lists partnership categories rather than a full roster of named partners. Several partner relationships involve government-linked or security-sensitive work, and are named here only where DynaByte and the partner have agreed to public disclosure.
     </div>
   </div>
 </section>

@@ -124,7 +124,7 @@
         .catch(function () {
           statusBox.style.display = 'block';
           statusBox.className = 'form-status err';
-          statusBox.textContent = 'Something went wrong sending this — please email info@dynabyte.co.bw or call us directly instead.';
+          statusBox.textContent = 'Something went wrong sending this. Please email info@dynabyte.co.bw or call us directly instead.';
         })
         .finally(function () {
           submitBtn.disabled = false;

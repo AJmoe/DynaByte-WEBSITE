@@ -11,7 +11,7 @@ require __DIR__ . '/../includes/header.php';
     <div class="breadcrumb"><a href="../index.php">Home</a> / <a href="../solutions.php">Solutions</a> / Smart Water Management</div>
     <span class="eyebrow" style="color:var(--water)">Pillar 02</span>
     <h1 class="page-title">Smart Water Management &amp; Metering</h1>
-    <p class="lede">DynaByte treats the municipal water network as a single connected system — from reservoir to household tap, with data flowing back at every stage, and configurations tailored to the size, terrain, and priorities of each municipality.</p>
+    <p class="lede">DynaByte treats the municipal water network as a single connected system, from reservoir to household tap, with data flowing back at every stage and configurations tailored to the size, terrain, and priorities of each municipality.</p>
   </div>
 </section>
 
@@ -105,7 +105,7 @@ require __DIR__ . '/../includes/header.php';
 
 <section class="statement">
   <div class="container">
-    <blockquote>A single point of visibility over the entire metered network — bulk and domestic — rather than fragmented readings across departments: real-time meter status, tamper/leak/reverse-flow alerts, remote diagnostics, and council-ready reporting.</blockquote>
+    <blockquote>A single point of visibility over the entire metered network, bulk and domestic, rather than fragmented readings across departments: real-time meter status, tamper/leak/reverse-flow alerts, remote diagnostics, and council-ready reporting.</blockquote>
     <cite>Meter Control Centre &amp; Data Analysis</cite>
   </div>
 </section>
