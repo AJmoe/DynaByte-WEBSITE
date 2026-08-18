@@ -44,7 +44,7 @@
   </div>
 
   <div class="container footer-bottom">
-    <p>© <?= CURRENT_YEAR ?> DynaByte. All rights reserved. · 100% Botswana-owned · Serowe, Botswana</p>
+    <p>© <?= CURRENT_YEAR ?> DynaByte. All rights reserved.</p>
     <p class="footer-dev-note">
       <a class="footer-dev-link" href="https://ajmoe.github.io/Nexora-Synth/" target="_blank" rel="noopener noreferrer" aria-label="Visit Nexora Synth">
         <span>This website was developed by</span>
