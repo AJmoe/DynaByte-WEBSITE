@@ -17,34 +17,50 @@ require __DIR__ . '/../includes/header.php';
 
 <section class="section">
   <div class="container">
-    <div class="bento">
-      <div class="tile c4 photo ar-standard reveal">
-        <img src="../assets/img/photos/water-plumbing-team.jpg" alt="Field team carrying out pipe rehabilitation and connection work" loading="lazy">
-        <div class="cap">
-          <h4>Plumbing &amp; Rehabilitation</h4>
-          <p>Pipe network repair, leak remediation, and coordinated civil/metering works planning.</p>
+    <div class="slideshow reveal" data-slideshow role="region" aria-roledescription="carousel" aria-label="Smart Water Management photos">
+      <div class="slideshow-viewport">
+        <div class="slideshow-track">
+          <div class="slide is-active">
+            <img src="../assets/img/photos/water-plumbing-team.jpg" alt="Field team carrying out pipe rehabilitation and connection work" loading="lazy">
+            <div class="slide-cap">
+              <h4>Plumbing &amp; Rehabilitation</h4>
+              <p>Pipe network repair, leak remediation, and coordinated civil/metering works planning.</p>
+            </div>
+          </div>
+          <div class="slide" aria-hidden="true">
+            <img src="../assets/img/photos/water-meters-row.jpg" alt="Row of installed domestic prepaid water meters" loading="lazy">
+            <div class="slide-cap">
+              <h4>Smart Water Metering</h4>
+              <p>Network-wide visibility and NRW reduction across bulk and domestic points.</p>
+            </div>
+          </div>
+          <div class="slide contain" aria-hidden="true">
+            <img src="../assets/img/photos/water-bulk-meter.png" alt="Blue bulk water meter product photo" loading="lazy">
+            <div class="slide-cap">
+              <h4>Smart Prepaid Metering</h4>
+              <p>Bulk and domestic metering with tamper and leak alerts.</p>
+            </div>
+          </div>
+          <div class="slide" aria-hidden="true">
+            <img src="../assets/img/photos/meter-control-centre.jpg" alt="Meter control centre monitor showing a live system portal view with network map" loading="lazy">
+            <div class="slide-cap">
+              <h4>Meter Control Centre</h4>
+              <p>Real-time monitoring, data analysis and reporting, and billing-system integration.</p>
+            </div>
+          </div>
         </div>
+        <button type="button" class="slide-nav prev" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button type="button" class="slide-nav next" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
       </div>
-      <div class="tile c2 photo ar-square reveal" style="--i:1">
-        <img src="../assets/img/photos/water-meters-row.jpg" alt="Row of installed domestic prepaid water meters" loading="lazy">
-        <div class="cap">
-          <h4>Smart Water Metering</h4>
-          <p>Network-wide visibility and NRW reduction across bulk and domestic points.</p>
-        </div>
-      </div>
-      <div class="tile c2 photo ar-square reveal" style="--i:2">
-        <img src="../assets/img/photos/water-bulk-meter.png" alt="Blue bulk water meter product photo" loading="lazy" style="background:var(--surface-2)">
-        <div class="cap">
-          <h4>Smart Prepaid Metering</h4>
-          <p>Bulk and domestic metering with tamper and leak alerts.</p>
-        </div>
-      </div>
-      <div class="tile c4 photo ar-standard reveal" style="--i:3">
-        <img src="../assets/img/photos/meter-control-centre.jpg" alt="Meter control centre monitor showing a live system portal view with network map" loading="lazy">
-        <div class="cap">
-          <h4>Meter Control Centre</h4>
-          <p>Real-time monitoring, data analysis and reporting, and billing-system integration.</p>
-        </div>
+      <div class="slide-dots">
+        <button type="button" class="dot is-active" aria-label="Show photo 1 of 4"></button>
+        <button type="button" class="dot" aria-label="Show photo 2 of 4"></button>
+        <button type="button" class="dot" aria-label="Show photo 3 of 4"></button>
+        <button type="button" class="dot" aria-label="Show photo 4 of 4"></button>
       </div>
     </div>
   </div>

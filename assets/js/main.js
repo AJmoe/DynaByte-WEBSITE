@@ -92,6 +92,63 @@
     }
   }
 
+  // ---- Slideshow ----
+  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  document.querySelectorAll('[data-slideshow]').forEach(function (root) {
+    var track = root.querySelector('.slideshow-track');
+    var slides = Array.prototype.slice.call(root.querySelectorAll('.slide'));
+    var dots = Array.prototype.slice.call(root.querySelectorAll('.dot'));
+    var prevBtn = root.querySelector('.slide-nav.prev');
+    var nextBtn = root.querySelector('.slide-nav.next');
+    var index = 0;
+    var timer = null;
+    var AUTOPLAY_MS = 6000;
+
+    function goTo(next) {
+      index = (next + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + (index * 100) + '%)';
+      slides.forEach(function (slide, i) {
+        var active = i === index;
+        slide.classList.toggle('is-active', active);
+        slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+      });
+      dots.forEach(function (dot, i) {
+        dot.classList.toggle('is-active', i === index);
+      });
+    }
+
+    function stopAutoplay() {
+      if (timer) { clearInterval(timer); timer = null; }
+    }
+
+    function startAutoplay() {
+      if (prefersReducedMotion || slides.length < 2) return;
+      stopAutoplay();
+      timer = setInterval(function () { goTo(index + 1); }, AUTOPLAY_MS);
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', function () { goTo(index - 1); startAutoplay(); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { goTo(index + 1); startAutoplay(); });
+    dots.forEach(function (dot, i) {
+      dot.addEventListener('click', function () { goTo(i); startAutoplay(); });
+    });
+
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { goTo(index - 1); startAutoplay(); }
+      if (e.key === 'ArrowRight') { goTo(index + 1); startAutoplay(); }
+    });
+
+    // Pause on hover/focus so a reader isn't fighting an autoplaying gallery.
+    root.addEventListener('mouseenter', stopAutoplay);
+    root.addEventListener('mouseleave', startAutoplay);
+    root.addEventListener('focusin', stopAutoplay);
+    root.addEventListener('focusout', startAutoplay);
+
+    goTo(0);
+    startAutoplay();
+  });
+
   // ---- Contact form ----
   var form = document.getElementById('consultationForm');
   if (form) {
