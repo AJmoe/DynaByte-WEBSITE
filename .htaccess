@@ -1,5 +1,5 @@
 # Block direct access to files that must never be served to the browser.
-<FilesMatch "^(config\.php|enquiries\.log)$">
+<FilesMatch "^(config\.php|enquiries\.log|Dockerfile|docker-entrypoint\.sh|\.dockerignore|\.gitignore)$">
   Require all denied
 </FilesMatch>
 

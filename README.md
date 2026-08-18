@@ -73,7 +73,35 @@ for DynaByte, not code changes:
 ## Deployment
 
 Any PHP 8-capable host works (shared hosting/cPanel, a VPS, etc.) — upload the
-whole folder as-is. No database, no environment variables, no build step.
-`.htaccess` (Apache) blocks direct access to `config.php` and `enquiries.log`;
-if the host runs Nginx instead, add equivalent `location` blocks denying those
-two files.
+whole folder as-is. No database, no build step. `.htaccess` (Apache) blocks
+direct access to `config.php`, `enquiries.log`, and the Docker files below;
+if the host runs Nginx instead, add equivalent `location` blocks denying
+those files.
+
+### Render
+
+Render has no native PHP runtime, so `Dockerfile` + `docker-entrypoint.sh`
+run the site as Apache + PHP in a container:
+
+- `Dockerfile` — `php:8.2-apache`, with `.htaccess` overrides enabled
+  (`AllowOverride All`, off by default in that image).
+- `docker-entrypoint.sh` — retargets Apache from port 80 to whatever port
+  Render assigns at runtime via `$PORT`.
+
+In the Render dashboard: **New → Web Service**, connect this repo, leave the
+build/start command fields blank (Render builds the `Dockerfile` directly),
+and deploy. No environment variables are required for the site to run.
+
+**Two things Render's free/starter web services don't give you, that this
+site's contact form assumes:**
+
+1. **A mail transport.** `mail()` in `contact-handler.php` has nothing to
+   send through on Render — there's no local sendmail/postfix. Every
+   enquiry still lands in `enquiries.log` (see below), so nothing is lost,
+   but no email will actually arrive until this is wired to real SMTP (see
+   the Contact form section above).
+2. **A persistent disk.** Render's default web service filesystem is
+   ephemeral — it resets on every deploy and on restarts. `enquiries.log`
+   will not survive either. Either add a Render persistent disk (paid) and
+   point the log path at it, or treat SMTP as the real fix rather than the
+   log as a durable record.
