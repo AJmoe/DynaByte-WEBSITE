@@ -64,6 +64,16 @@ require __DIR__ . '/includes/header.php';
         <div class="big-stat">2</div>
         <h4>Security-First Engineering, Two Sectors</h4>
         <p>Built on cryptography, biometrics, and critical-infrastructure discipline — applied equally to identity systems and water networks.</p>
+        <ul class="tile-sector-list">
+          <li class="copper">
+            <b>Secure Digital Identity &amp; Critical Infrastructure</b>
+            <span>National eID, encryption &amp; authentication devices, biometrics</span>
+          </li>
+          <li class="teal">
+            <b>Smart Water Management</b>
+            <span>Prepaid metering, NRW reduction, meter control centres</span>
+          </li>
+        </ul>
       </div>
       <div class="tile c2 reveal" style="--i:2">
         <h4>Bespoke Solutions</h4>
