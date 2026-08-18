@@ -772,8 +772,9 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
   justify-content: center;
   width: 46px;
   height: 46px;
-  margin: 18px auto 0;
+  margin-top: 18px;
   border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 50%;
   color: rgba(255,255,255,0.72);
   transition: color 0.15s ease, border-color 0.15s ease;
 }
