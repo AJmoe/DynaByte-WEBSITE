@@ -1091,6 +1091,13 @@ h3.card-title { font-size: 18px; margin-bottom: 8px; }
 @media (max-width: 900px) {
   .bento { grid-template-columns: repeat(2, 1fr); }
   .bento .tile.c2, .bento .tile.c3, .bento .tile.c4, .bento .tile.c6 { grid-column: span 2; }
+  /* Below this width every tile goes full-width and stacks into its own
+     row, so a photo tile with no ar-* class (sized to match a sibling's
+     height at wider widths — see .bento .tile.photo img above) no longer
+     has a sibling to match. Give it a sane ratio of its own here instead. */
+  .bento .tile.photo:not(.ar-tall):not(.ar-standard):not(.ar-square):not(.ar-wide) {
+    aspect-ratio: 16 / 9;
+  }
 }
 @media (max-width: 560px) {
   .bento { grid-template-columns: 1fr; }

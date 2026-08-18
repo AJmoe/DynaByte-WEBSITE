@@ -53,7 +53,7 @@ require __DIR__ . '/includes/header.php';
     <span class="eyebrow navy reveal">Why DynaByte</span>
     <h2 class="section-title reveal">Four things that don't change between projects.</h2>
     <div class="bento">
-      <div class="tile c3 photo ar-tall reveal">
+      <div class="tile c3 photo reveal">
         <img src="assets/img/photos/gaborone-skyline.jpg" alt="Gaborone city skyline, Botswana" loading="lazy">
         <div class="cap">
           <h4>100% Botswana Owned</h4>
