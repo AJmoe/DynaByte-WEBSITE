@@ -44,14 +44,7 @@
   </div>
 
   <div class="container footer-bottom">
-    <p>© <?= CURRENT_YEAR ?> DynaByte. All rights reserved.</p>
-    <p class="footer-dev-note">
-      <a class="footer-dev-link" href="https://ajmoe.github.io/Nexora-Synth/" target="_blank" rel="noopener noreferrer" aria-label="Visit Nexora Synth">
-        <span>This website was developed by</span>
-        <img src="<?= $base ?>assets/img/nexora-synth-full-transparent.png" alt="Nexora Synth logo">
-        <span class="footer-dev-tooltip" role="tooltip">Click this to visit the site</span>
-      </a>
-    </p>
+    <p>© <?= CURRENT_YEAR ?> DynaByte. All rights reserved. <a class="footer-dev-link" href="https://ajmoe.github.io/Nexora-Synth/" target="_blank" rel="noopener noreferrer">Website By Nexora Synth</a></p>
   </div>
 </footer>
 
